@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+data/
+reports/
+unet/runs/
+unet/reports/
+*.pt
+*.npz
+*.pptx
+*.pdf
